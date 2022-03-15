@@ -4,12 +4,11 @@
 * Users can't use decks/flashcards or study sessions features without logging in. 
 
 ## 2. Decks
-* Users can see their study decks and the cards inside each deck.
-* Users can create, edit, and delete both decks and cards.
-
+* Users can see their study decks in a list on their homepage
+* Users can create, edit, and delete decks
 ## 3. Cards
-* Users can see their study decks and the cards inside each deck.
-* Users can create, edit, and delete both decks and cards.
+* Users can see their cards inside each deck.
+* Users can create, edit, and delete cards.
 
 ## 4. Study Sessions/Progress
 * Users can start a study session that will go through 10 cards, rating how well they did on each card from 1-5.
