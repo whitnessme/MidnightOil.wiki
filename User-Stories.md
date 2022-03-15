@@ -14,10 +14,10 @@
     * D: I want to delete a deck that I no longer use and don't want to see anymore
 ## Cards
 As a logged-in user:
-   * C: I want to create a new card for my deck so I can have more material to study
-   * R: I want to see the contents of each card in a deck so I can see what I will be studying. 
-   * U: I want to edit individual cards for when I need to add something or I accidentally typed something wrong
-   * D: I want to delete a card that I no longer need.
+    * C: I want to create a new card for my deck so I can have more material to study
+    * R: I want to see the contents of each card in a deck so I can see what I will be studying. 
+    * U: I want to edit individual cards for when I need to add something or I accidentally typed something wrong
+    * D: I want to delete a card that I no longer need.
 
 ## Study Session
 As a logged-in user:
