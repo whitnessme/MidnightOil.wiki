@@ -3,15 +3,20 @@
 * Users can use a demo log-in to try the site.
 * Users can't use decks/flashcards or study sessions features without logging in. 
 
-## 2. Decks/Flashcards
+## 2. Decks
 * Users can see their study decks and the cards inside each deck.
 * Users can create, edit, and delete both decks and cards.
 
-## 3. Study Sessions/Progress
+## 3. Cards
+* Users can see their study decks and the cards inside each deck.
+* Users can create, edit, and delete both decks and cards.
+
+## 4. Study Sessions/Progress
 * Users can start a study session that will go through 10 cards, rating how well they did on each card from 1-5.
 * Users can see their progress bar go up 1/10th with each 2-5 rating, users will redo every 1 rated card in the session.
 * Users can see the checkpoint/results after finishing the session, how many of each rating they did and the current mastery percentage for the deck.
 
-## 4. Shared Decks
+Bonus:
+## 5. Shared Decks
 * Users can see a list of decks made by other users and make a copy of them for their account to study
 * Users can chose to allow their decks to be shared, either on creation or when editing a deck.
