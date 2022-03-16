@@ -1,10 +1,10 @@
-### 1. Welcome Page _"/"_ `<Welcome />`
+### 1. Landing (no user) _"/"_ `<Landing />`
 * `<NavBar />`
     * Logo
     * About info?
     * Log In & Get Started buttons
 
-### 2. Landing/User Page _"/"_ `<Landing />`
+### 2. Dashboard Page (logged in) _"/dashboard"_ `<Dashboard />`
 * `<NavBar />`
     * Logo
     * small User photo
