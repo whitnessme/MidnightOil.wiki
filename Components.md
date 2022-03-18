@@ -31,10 +31,10 @@
     * Icon, Deck name, About
     * _Mastery percentage (coming soon)_
     * _Study button (coming soon)_
-    * `<CardsButtons />`
-        * Preview Cards | _has `<CardsListTab />` show_
-        * Edit Cards | _has `<CreateCardsFormTab />` show_
-        * _Browse Deck (coming soon)_
+* `<CardsButtons />`
+    * Preview Cards | _has `<CardsListTab />` show_
+    * Edit Cards | _has `<CreateCardsFormTab />` show_
+    * _Browse Deck (coming soon)_
 * `<CardsListTab />`
     * `<CardPreview />` (map)
         * Rectangle:
