@@ -24,7 +24,7 @@
 * + Button | Create new Deck
     * `<CreateDeckModal />`
 
-### 3. Deck Page _"/decks/deck_id" `<DeckPage />`
+### 3. Deck Page _"/decks/deck_id"_ `<DeckPage />`
 * `<NavBar />`
 * `<DeckHeader />`
     * "<-- Back to Decks" button on bar of its own
