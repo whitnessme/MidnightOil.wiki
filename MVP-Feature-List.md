@@ -10,7 +10,7 @@
 * Users can see their cards inside each deck.
 * Users can create, edit, and delete cards.
 
-Future Features:
+_**Future Features:**_
 ## 4. Study Sessions/Progress
 * Users can start a study session that will go through 10 cards, rating how well they did on each card from 1-5.
 * Users can see their progress bar go up 1/10th with each 2-5 rating, users will redo every 1 rated card in the session.
