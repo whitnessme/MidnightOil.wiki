@@ -41,7 +41,7 @@
             * Left side: Front
             * Right side: Back
         * Pencil icon to edit the card
-            * `<EditCardModal />`
+            * ✏️ `<EditCardModal />`
         * Set confidence level: (edit rating)
             * column of 1-5 colored boxes
 * `<CreateCardsTab />`
@@ -53,3 +53,21 @@
         * Above the cards: "Discard Changes" | "Save"
         * Front card
         * Back card
+
+### 4. Study Session Page _"/decks/:deck_id/study/:studyId"_ `<StudyPage />`
+* `<ProgressBar />`
+    * deck name, card "x/total"
+    * `<ProgressImage />`
+        * change to show encouragement? 
+    * 10 shapes that fill every card done with confidence color
+    * "This Round(#):" & timer
+* Main Content Div
+    * `<FlipCard />`
+        * Front OR Back of card
+            * If you are owner of deck: ✏️ `<EditCardModal />`
+        * Large "Reveal Answer" button OR "How well did you know this?" bar with 1-5 options from "Not at all" to "Perfectly".
+    * `<Checkpoint />`(Once done with 10 marks, hides FlipCard)
+        * "Checkpoint" title
+        * Percentage ring with XX.X% mastery in middle
+        * Label on how much more to reach 100% mastery?
+        * "< Back to Dashboard" & "Study 10 more Cards >" buttons 
