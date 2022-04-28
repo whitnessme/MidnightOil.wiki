@@ -59,8 +59,9 @@
     * deck name, card "x/total"
     * `<ProgressImage />`
         * change to show encouragement? 
-    * 10 shapes that fill every card done with confidence color
-    * "This Round(#):" & timer
+    * <ProgressShapes />
+        * 10 shapes that fill every card done with confidence color
+        * "This Round(#):" & timer
 * Main Content Div
     * `<FlipCard />`
         * Front OR Back of card
