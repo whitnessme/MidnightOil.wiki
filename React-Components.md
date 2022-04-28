@@ -54,7 +54,7 @@
         * Front card
         * Back card
 
-### 4. Study Session Page _"/decks/:deck_id/study/:studyId"_ `<StudyPage />`
+### 4. Study Session Page _"/decks/:deck_id/study"_ `<StudyPage />`
 * `<ProgressBar />`
     * deck name, card "x/total"
     * `<ProgressImage />`
