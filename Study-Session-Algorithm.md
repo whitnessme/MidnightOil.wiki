@@ -6,5 +6,5 @@ I have decided to go with A.J Walker's Alias Method to have weighted random sele
 
 
 ### Possible Packages:
-[Python Vose Alias Method](https://github.com/asmith26/Vose-Alias-Method)
-[Node.js Walker Sample Package](https://github.com/mattbierner/walker-sample)
+- [Python Vose Alias Method](https://github.com/asmith26/Vose-Alias-Method)
+- [Node.js Walker Sample Package](https://github.com/mattbierner/walker-sample)
