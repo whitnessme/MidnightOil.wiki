@@ -6,3 +6,6 @@
 * [User Stories](https://github.com/whitnessme/MidnightOil/wiki/User-Stories)
 * [Components](https://github.com/whitnessme/MidnightOil/wiki/Components)
 * [Wireframe Planning](https://github.com/whitnessme/MidnightOil/wiki/Wireframe-Planning)
+
+_NEW:_
+* [Study Session Feature](https://github.com/whitnessme/MidnightOil/wiki/Study-Session-Feature)
