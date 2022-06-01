@@ -70,6 +70,8 @@ _Situations that I'm considering:_
 **Cons:**
  1. Lots of instances of study sessions created & lots of data
  2. What about the edge cases?
+    - Would have to be saving the updated array each time with whether or not they'll answered it because on refresh any array would disappear. 
+    - Could save only array of cards in local storage? Or update context? 
  3. Lots of fetching and api calls to both cards & study sessions, could slow things down. 
 
 ## Study Session in Local Storage Version
