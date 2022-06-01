@@ -1,4 +1,4 @@
-# Study Session Algorithm 
+# Study Session Feature
 
 > The outcome desired is that the selected confidence level of a card will increase or decrease the chance of the card showing up in the next study session.
 
@@ -63,6 +63,7 @@ _Situations that I'm considering:_
 - Checkpoint page appears to show the statistics of the session
     - The percentages of each confidence rating
     - Show proficiency level (confidence levels are certain "points") 
+
 **Pros:**
  1. Saves all data, could be used for a chart on their improvement over time
  2. All handled in the same way, through the database
@@ -72,12 +73,49 @@ _Situations that I'm considering:_
  2. What about the edge cases?
     - Would have to be saving the updated array each time with whether or not they'll answered it because on refresh any array would disappear. 
     - Could save only array of cards in local storage? Or update context? 
- 3. Lots of fetching and api calls to both cards & study sessions, could slow things down. 
+ 3. Lots of fetching and api calls to both cards & study sessions, could slow things down.
+4. For refreshes, I would need to hold onto the study session id somehow...
+
+
+***
 
 ## Study Session in Local Storage Version
+#### Step 1:
+- User initiates a study session
+- Local storage object is emptied / Reset cards array to empty & counters to 0.
+- API fetch to study_cards_routes to get 10 random cards & puts them in the empty cards array in local storage
+#### Step 2:
+- Card shows up, front-facing
+    - Key into study session --> cards array to pick out cardId
+    - API fetch to get ONE card (then if they edit card to fix typo or add then the state change can update the card's face automatically) 
+    - `curr_rating` will determine the border-bottom & button color (grey if the card hasn't been "seen" yet)
+- User click "Reveal Answer" button
+#### Step 3:
+- Card flips, back-facing now
+- User clicks 1-5 confidence rating
+    - PUT _card_ to update the `curr_rating` row.
+    - update local storage object for the chosen rating counter
+#### Step 4:
+- Card is removed from the queue/array if confidence is self-assessed as a 2-5 rating.
+    - Card isn't removed for getting a 1 rating & will show up again at the end (like Anki)
+#### Step 5:
+- Repeat **Steps 2-5** until queue/array is empty.
+#### Step 6:
+- Checkpoint page appears to show the statistics of the session (pulled from the local storage) 
+    - The percentages of each confidence rating
+    - Show proficiency level (confidence levels are certain "points") 
 
-Study button clear local storage > starts "study session" in local storage with:
+**Pros:**
+1. Saves a lot of space and time from not having to update through the backend to the database
+2. Will be persisted if refreshed but traveling away from the study page will still allow a new session to start because the Study buttons will wipe the local storage object. 
 
+**Cons:**
+1. No data saved on previous study sessions (would need a solution for this if I wanted to implement a progress chart feature) 
+2. Lots of moving parts for different things--but doable!
+
+***
+
+_Basically what needs to be saved, either as a database table OR a local storage object:_
 | key | type  |
 |--|--|
 |deck_id  | integer |
